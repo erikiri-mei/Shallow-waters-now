@@ -212,6 +212,32 @@ const events = [
 
 const translations = {
   en: {
+    profileWelcome: "Welcome",
+profileOverview: "Overview",
+profileInterests: "My interests",
+profileMyActivities: "My activities",
+profileOrganised: "Organised by me",
+profileNotifications: "Notifications",
+profileGallery: "My gallery",
+profileSavedEvents: "Saved events",
+profileWishlist: "My wishlist",
+profileEdit: "Edit profile",
+profileUpcoming: "Upcoming",
+profilePending: "Pending",
+profilePast: "Past activities",
+profileDisplayName: "Display name",
+profileUsername: "Username",
+profileBio: "Bio",
+profileVisibility: "Profile visibility",
+profileShowInterests: "Show my interests",
+profileShowActivities: "Show my activities",
+profileSaveChanges: "Save changes",
+profileUploadAvatar: "Change profile picture",
+profileUploadGallery: "Add photos",
+profileUpcomingCount: "Upcoming",
+profileOrganisedCount: "Organised",
+profileAttendedCount: "Attended",
+profileSavedCount: "Saved",
     navDiscover: "Discover",
     navCommunity: "Community plans",
     navHow: "How to participate?",
@@ -317,8 +343,7 @@ const translations = {
     eventInAlgiers: "EVENT IN ALGIERS",
     date: "Date:",
     place: "Place:",
-    admission: "Admission:",
-    checkSource: "Check the supplied event source ↗",
+    admission: "Admission:", checkSource: "Check the supplied event source ↗",
     confirmEvent: "Please confirm the event details with its organiser before attending.",
     ended: "This event has ended",
     happening: "Happening now!",
@@ -340,10 +365,127 @@ const translations = {
     fillRequired: "Please fill in all the required fields.",
     published: "Your community plan has been published on this device!",
     fullAlert: "Sorry, this plan is full.",
-    mapError: "The map needs an internet connection to load."
+    mapError: "The map needs an internet connection to load.",
+    profileSaveChanges: "Save changes",
+profileOverview: "Overview",
+profileInterests: "Interests",
+profileMyActivities: "My activities",
+profileOrganised: "Organised",
+profileNotifications: "Notifications",
+profileGallery: "Gallery",
+profileSavedEvents: "Saved events",
+profileWishlist: "Wishlist",
+profileEdit: "Edit profile",
+profileDisplayName: "Display name",
+profileBio: "Bio",
+profileVisibility: "Profile visibility",
+profileShowInterests: "Show my interests",
+profileShowActivities: "Show my activities",
+profileUploadAvatar: "Upload profile picture",
+profileUploadGallery: "Upload gallery photos",
+
+profileEyebrow: "YOUR WESH KAYEN? SPACE",
+profileWelcomeHeading: "Welcome back,",profileWelcomeText: "Your activities, your interests, your little corner of Algiers.",
+profileYourProfile: "YOUR PROFILE",
+profileChangePicture: "Change picture",
+profileOverviewEyebrow: "01 / YOUR ACTIVITY",
+profileOverviewHeading: "Your overview",profileSettings: "Settings",
+profilePhotoGallery: "Photo gallery",
+interestsFollowing: "Interests I follow",
+interestsIntro: "Choose the topics you're interested in. Your interests are private by default.",
+interestsExplore: "Explore interests",
+interestsSearch: "Search interests...",
+interestsCreateHeading: "Can't find your interest?",
+interestsCreateText: "Create a custom tag for everyone to discover.",
+interestsCreateButton: "+ Create interest",
+interestsLoading: "Loading interests...",
+interestsLoadingMine: "Loading your interests...",
+interestsEmpty: "You haven't followed any interests yet.",
+interestsEmptyAvailable: "No interests available yet.",
+interestsFollow: "+ Follow",
+interestsFollowingButton: "✓ Following",
+interestsCreatePlaceholder: "e.g. Cosplay, Indie films...",interestsCreateSuccess: "Interest created successfully!",
+interestsUpdateError: "Couldn't update that interest. Please try again.",
+profileEyebrow: "YOUR WESH KAYEN? SPACE",
+profileWelcomeHeading: "Welcome back,",profileWelcomeText: "Your activities, your interests, your little corner of Algiers.",
+profileYourProfile: "YOUR PROFILE",
+profileChangePicture: "Change picture",profileOverviewEyebrow: "01 / YOUR ACTIVITY",
+profileOverviewHeading: "Your overview",profileSettings: "Settings",
+profilePhotoGallery: "Photo gallery",
+    overviewUpcoming: "Upcoming",
+overviewAttended: "Attended",
+overviewSaved: "Saved",
+    myActivitiesEyebrow: "03 / WHERE YOU'RE GOING",
+myActivitiesHeading: "My activities",
+myActivitiesUpcomingTab: "Upcoming",
+myActivitiesPendingTab: "Pending requests",
+myActivitiesPastTab: "Past activities",
+myActivitiesUpcomingHeading: "Upcoming activities",
+myActivitiesUpcomingEmpty: "Your upcoming activities will appear here.",
+myActivitiesPendingHeading: "Pending requests",
+myActivitiesPendingEmpty: "Requests waiting for a decision will appear here.",
+myActivitiesPastHeading: "Past activities",
+myActivitiesPastEmpty: "Your past activities will appear here.",
+    organisedEyebrow: "04 / YOUR IDEAS IN ACTION",
+organisedHeading: "Organised by me",
+organisedCreatePlan: "Create a plan ↗",
+organisedEmpty: "Activities you've organised will appear here.",
+    notificationsEyebrow: "05 / WHAT'S HAPPENING",
+notificationsHeading: "Notifications",
+notificationsUnread: "0 unread",
+notificationsEmpty: "Your notifications will appear here.",
+    galleryEyebrow: "06 / LITTLE MOMENTS",
+galleryHeading: "My photo gallery",
+galleryDescription: "Share a few pictures of your hobbies, projects and interests.",
+galleryAdd: "+ Add pictures",
+galleryEmpty: "Your gallery is empty for now.",
+galleryPrivacy: "You control whether your gallery is public or private. Avoid uploading pictures that reveal private information or your location.",
+    savedEventsEyebrow: "07 / FOR ANOTHER DAY",
+savedEventsHeading: "Saved events",
+savedEventsEmpty: "Your saved events will appear here.",
+    wishlistEyebrow: "08 / SOMEDAY, MAYBE?",
+wishlistHeading: "My wishlist",
+wishlistEmpty: "Activities you'd love to see in Algiers will appear here.",
+    editProfileEyebrow: "09 / MAKE IT YOURS",
+editProfileHeading: "Edit my profile",
+editProfileAbout: "About me",
+editProfileNamePlaceholder: "What should people call you?",
+editProfileBioPlaceholder: "Tell the community a little about yourself...",
+editProfilePublic: "Public profile",
+editProfilePrivate: "Private profile",
+editProfileShowInterests: "Show my interests on my public profile",
+editProfileShowActivities: "Show my activities on my public profile",
+editProfileSave: "Save changes ✳",
+dashboardBack: "← Back to Discover",
   },
 
   fr: {
+    profileWelcome: "Bienvenue",
+profileOverview: "Vue d'ensemble",
+profileInterests: "Mes centres d'intérêt",
+profileMyActivities: "Mes activités",
+profileOrganised: "Organisées par moi",
+profileNotifications: "Notifications",
+profileGallery: "Ma galerie",
+profileSavedEvents: "Événements enregistrés",
+profileWishlist: "Ma liste d'envies",
+profileEdit: "Modifier le profil",
+profileUpcoming: "À venir",
+profilePending: "En attente",
+profilePast: "Activités passées",
+profileDisplayName: "Nom affiché",
+profileUsername: "Nom d'utilisateur",
+profileBio: "Biographie",
+profileVisibility: "Visibilité du profil",
+profileShowInterests: "Afficher mes centres d'intérêt",
+profileShowActivities: "Afficher mes activités",
+profileSaveChanges: "Enregistrer les modifications",
+profileUploadAvatar: "Changer la photo de profil",
+profileUploadGallery: "Ajouter des photos",
+profileUpcomingCount: "À venir",
+profileOrganisedCount: "Organisées",
+profileAttendedCount: "Participées",
+profileSavedCount: "Enregistrées",
     navDiscover: "Découvrir",
     navCommunity: "Plans communautaires",
     navHow: "Comment participer ?",
@@ -445,8 +587,7 @@ const translations = {
     footerSmall: "Prototype de projet scolaire · 2026",
 
     details: "Détails",
-    save: "Enregistrer l'événement",
-    eventInAlgiers: "ÉVÉNEMENT À ALGER",
+    save: "Enregistrer l'événement",    eventInAlgiers: "ÉVÉNEMENT À ALGER",
     date: "Date :",
     place: "Lieu :",
     admission: "Entrée :",
@@ -472,9 +613,124 @@ const translations = {
     fillRequired: "Remplis tous les champs obligatoires.",
     published: "Ton plan communautaire a été publié sur cet appareil !",
     fullAlert: "Désolé, ce plan est complet.",
-    mapError: "Une connexion Internet est nécessaire pour charger la carte."
+    mapError: "Une connexion Internet est nécessaire pour charger la carte.",      profileSaveChanges: "Enregistrer les modifications",
+profileOverview: "Aperçu",profileInterests: "Centres d'intérêt",
+profileMyActivities: "Mes activités",
+profileOrganised: "Organisés",
+profileNotifications: "Notifications",
+profileGallery: "Galerie",
+profileSavedEvents: "Événements enregistrés",
+profileWishlist: "Liste de souhaits",
+profileEdit: "Modifier le profil",
+profileDisplayName: "Nom affiché",
+profileBio: "Biographie",
+profileVisibility: "Visibilité du profil",
+profileShowInterests: "Afficher mes centres d'intérêt",profileShowActivities: "Afficher mes activités",
+profileUploadAvatar: "Téléverser une photo de profil",
+profileUploadGallery: "Téléverser des photos",
+profileEyebrow: "TON ESPACE",
+profileWelcomeText: "Gère ton profil et découvre ta communauté.",
+profileYourProfile: "TON PROFIL",
+profileChangePicture: "Changer de photo",
+profileOverviewEyebrow: "TON ESPACE PERSONNEL",
+profileOverviewHeading: "Ton aperçu",
+profileSettings: "Paramètres",
+profilePhotoGallery: "Galerie photos",
+profileWelcomeHeading: "Bon retour,",
+interestsFollowing: "Mes centres d'intérêt",
+interestsIntro: "Choisis les sujets qui t'intéressent. Tes abonnements sont privés par défaut.",
+interestsExplore: "Explorer les centres d'intérêt",
+interestsSearch: "Rechercher un centre d'intérêt...",
+interestsCreateHeading: "Tu ne trouves pas ton centre d'intérêt ?",
+interestsCreateText: "Crée un tag personnalisé que tout le monde pourra découvrir.",interestsCreateButton: "+ Créer un centre d'intérêt",
+interestsLoading: "Chargement des centres d'intérêt...",
+interestsLoadingMine: "Chargement de tes centres d'intérêt...",
+interestsEmpty: "Tu ne suis encore aucun centre d'intérêt.",
+interestsEmptyAvailable: "Aucun centre d'intérêt disponible.",interestsFollow: "+ Suivre",
+interestsFollowingButton: "✓ Abonné",
+interestsCreatePlaceholder: "Ex. : Cosplay, cinéma indépendant...",
+interestsCreateSuccess: "Centre d'intérêt créé avec succès !",
+interestsUpdateError: "Impossible de modifier cet abonnement. Réessaie.",
+    profileEyebrow: "VOTRE ESPACE WESH KAYEN ?",
+    profileWelcomeHeading: "Bon retour,",    profileWelcomeText: "Vos activités, vos centres d'intérêt, votre petit coin d'Alger.",    profileYourProfile: "VOTRE PROFIL",
+    profileChangePicture: "Changer la photo",
+    profileOverviewEyebrow: "01 / VOTRE ACTIVITÉ",
+    profileOverviewHeading: "Votre aperçu",
+    profileSettings: "Paramètres",
+    profilePhotoGallery: "Galerie photos",
+    overviewUpcoming: "À venir",
+overviewAttended: "Participations",
+overviewSaved: "Enregistrés",
+    myActivitiesEyebrow: "03 / VOS PROCHAINES SORTIES",
+myActivitiesHeading: "Mes activités",
+myActivitiesUpcomingTab: "À venir",myActivitiesPendingTab: "Demandes en attente",
+myActivitiesPastTab: "Activités passées",
+myActivitiesUpcomingHeading: "Activités à venir",
+myActivitiesUpcomingEmpty: "Vos prochaines activités apparaîtront ici.",
+myActivitiesPendingHeading: "Demandes en attente",
+myActivitiesPendingEmpty: "Les demandes en attente de décision apparaîtront ici.",
+myActivitiesPastHeading: "Activités passées",
+myActivitiesPastEmpty: "Vos activités passées apparaîtront ici.",
+    organisedEyebrow: "04 / VOS IDÉES EN ACTION",
+organisedHeading: "Organisées par moi",
+organisedCreatePlan: "Créer un projet ↗",
+organisedEmpty: "Les activités que vous avez organisées apparaîtront ici.",
+    notificationsEyebrow: "05 / QUOI DE NEUF ?",
+notificationsHeading: "Notifications",
+notificationsUnread: "0 non lues",
+notificationsEmpty: "Vos notifications apparaîtront ici.",
+    galleryEyebrow: "06 / PETITS MOMENTS",
+galleryHeading: "Ma galerie photos",
+galleryDescription: "Partagez quelques photos de vos loisirs, projets et centres d'intérêt.",
+galleryAdd: "+ Ajouter des photos",
+galleryEmpty: "Votre galerie est encore vide.",
+galleryPrivacy: "Vous choisissez si votre galerie est publique ou privée. Évitez de publier des photos révélant des informations personnelles ou votre localisation.",
+    savedEventsEyebrow: "07 / POUR UN AUTRE JOUR",
+savedEventsHeading: "Événements enregistrés",
+savedEventsEmpty: "Vos événements enregistrés apparaîtront ici.",
+    wishlistEyebrow: "08 / UN JOUR, PEUT-ÊTRE ?",
+wishlistHeading: "Ma liste de souhaits",
+wishlistEmpty: "Les activités que vous aimeriez découvrir à Alger apparaîtront ici.",
+    editProfileEyebrow: "09 / PERSONNALISEZ VOTRE ESPACE",
+editProfileHeading: "Modifier mon profil",
+editProfileAbout: "À propos de moi",
+editProfileNamePlaceholder: "Comment souhaitez-vous être appelé(e) ?",
+editProfileBioPlaceholder: "Parlez un peu de vous à la communauté...",
+editProfilePublic: "Profil public",
+editProfilePrivate: "Profil privé",
+editProfileShowInterests: "Afficher mes centres d'intérêt sur mon profil public",
+editProfileShowActivities: "Afficher mes activités sur mon profil public",
+editProfileSave: "Enregistrer les modifications ✳",
+dashboardBack: "← Retour à Découvrir",
   },
+  
   ar: {
+    profileWelcome: "مرحباً",
+profileOverview: "نظرة عامة",
+profileInterests: "اهتماماتي",
+profileMyActivities: "أنشطتي",
+profileOrganised: "الأنشطة التي أنظمها",
+profileNotifications: "الإشعارات",
+profileGallery: "معرض الصور",
+profileSavedEvents: "الفعاليات المحفوظة",
+profileWishlist: "قائمة أمنياتي",
+profileEdit: "تعديل الملف الشخصي",
+profileUpcoming: "القادمة",
+profilePending: "قيد الانتظار",
+profilePast: "الأنشطة السابقة",
+profileDisplayName: "الاسم الظاهر",
+profileUsername: "اسم المستخدم",
+profileBio: "نبذة عني",
+profileVisibility: "خصوصية الملف الشخصي",
+profileShowInterests: "إظهار اهتماماتي",
+profileShowActivities: "إظهار أنشطتي",
+profileSaveChanges: "حفظ التغييرات",
+profileUploadAvatar: "تغيير الصورة الشخصية",
+profileUploadGallery: "إضافة صور",
+profileUpcomingCount: "القادمة",
+profileOrganisedCount: "المنظمة",
+profileAttendedCount: "المشاركة فيها",
+profileSavedCount: "المحفوظة",
     navDiscover: "اكتشف",
     navCommunity: "الأنشطة المجتمعية",
     navHow: "كيف تشارك؟",
@@ -580,8 +836,7 @@ const translations = {
     date: "التاريخ:",
     place: "المكان:",
     admission: "الدخول:",
-    checkSource: "راجع مصدر الفعالية ↗",
-    confirmEvent: "يرجى التأكد من تفاصيل الفعالية مع المنظم قبل الحضور.",
+    checkSource: "راجع مصدر الفعالية ↗",    confirmEvent: "يرجى التأكد من تفاصيل الفعالية مع المنظم قبل الحضور.",
     ended: "انتهت هذه الفعالية",
     happening: "تجري الآن!",
     startsIn: "تبدأ خلال",
@@ -592,19 +847,106 @@ const translations = {
     planTag: "نشاط مجتمعي",
     bring: "أحضر معك:",
     justBring: "يكفي حضورك!",
-    organisedBy: "ينظمه",
+        organisedBy: "ينظمه",
     interested: "مهتم",
     planFull: "اكتمل العدد",
     join: "أرغب في المشاركة",
-    demoCounter: "عداد اهتمام تجريبي، محفوظ على هذا الجهاز.",
-    invalidDate: "يرجى إدخال تاريخ ووقت صحيحين.",
-    futureDate: "يرجى اختيار تاريخ ووقت في المستقبل.",
+    demoCounter: "عداد اهتمام تجريبي، محفوظ على هذا الجهاز.",    invalidDate: "يرجى إدخال تاريخ ووقت صحيحين.",    futureDate: "يرجى اختيار تاريخ ووقت في المستقبل.",
     fillRequired: "يرجى ملء جميع الحقول المطلوبة.",
     published: "تم نشر نشاطك المجتمعي على هذا الجهاز!",
     fullAlert: "عذراً، اكتمل عدد المشاركين في هذا النشاط.",
-    mapError: "تحتاج الخريطة إلى اتصال بالإنترنت حتى يتم تحميلها."
-  },
-  };
+    mapError: "تحتاج الخريطة إلى اتصال بالإنترنت حتى يتم تحميلها.",
+    profileSaveChanges: "حفظ التغييرات",
+profileOverview: "نظرة عامة",
+profileInterests: "الاهتمامات",
+profileMyActivities: "أنشطتي",
+profileOrganised: "الأنشطة التي أنظمها",
+profileNotifications: "الإشعارات",
+profileGallery: "المعرض",
+profileSavedEvents: "الفعاليات المحفوظة",
+profileWishlist: "قائمة الأمنيات",
+profileEdit: "تعديل الملف الشخصي",
+profileDisplayName: "الاسم المعروض",
+profileBio: "نبذة شخصية",
+profileVisibility: "خصوصية الملف الشخصي",
+profileShowInterests: "إظهار اهتماماتي",
+profileShowActivities: "إظهار أنشطتي",
+profileUploadAvatar: "تحميل صورة الملف الشخصي",
+profileUploadGallery: "تحميل صور المعرض",
+profileEyebrow: "مساحتك",profileWelcomeText: "أدر ملفك الشخصي واكتشف مجتمعك.",
+profileYourProfile: "ملفك الشخصي",
+profileChangePicture: "تغيير الصورة",
+profileOverviewEyebrow: "لوحة التحكم",
+profileOverviewHeading: "نظرة عامة",
+profileSettings: "الإعدادات",
+profilePhotoGallery: "معرض الصور",
+profileWelcomeHeading: "مرحباً بعودتك،",
+interestsFollowing: "الاهتمامات التي أتابعها",
+interestsIntro: "اختر المواضيع التي تهمك. اهتماماتك خاصة افتراضياً.",
+interestsExplore: "استكشف الاهتمامات",interestsSearch: "ابحث عن اهتمامات...",
+interestsCreateHeading: "لم تجد اهتمامك؟",
+interestsCreateText: "أنشئ تصنيفاً مخصصاً ليتمكن الجميع من اكتشافه.",
+interestsCreateButton: "+ إنشاء اهتمام",
+interestsLoading: "جارٍ تحميل الاهتمامات...",interestsLoadingMine: "جارٍ تحميل اهتماماتك...",
+interestsEmpty: "لم تتابع أي اهتمامات بعد.",
+interestsEmptyAvailable: "لا توجد اهتمامات متاحة حالياً.",
+interestsFollow: "+ متابعة",
+interestsFollowingButton: "✓ تتابعه",
+interestsCreatePlaceholder: "مثلاً: التنكر، الأفلام المستقلة...",interestsCreateSuccess: "تم إنشاء الاهتمام بنجاح!",
+interestsUpdateError: "تعذر تحديث الاهتمام. حاول مرة أخرى.",
+    profileEyebrow: "مساحتك في WESH KAYEN؟",    profileWelcomeHeading: "مرحباً بعودتك،",    profileWelcomeText: "أنشطتك واهتماماتك وركنك الصغير في الجزائر العاصمة.",    profileYourProfile: "ملفك الشخصي",
+    profileChangePicture: "تغيير الصورة",
+    profileOverviewEyebrow: "01 / نشاطك",
+    profileOverviewHeading: "نظرة عامة",
+    profileSettings: "الإعدادات",
+    profilePhotoGallery: "معرض الصور",
+    overviewUpcoming: "القادمة",
+    overviewAttended: "الأنشطة التي شاركت فيها",
+    overviewSaved: "المحفوظة",
+    myActivitiesEyebrow: "03 / إلى أين أنت ذاهب؟",
+myActivitiesHeading: "أنشطتي",
+myActivitiesUpcomingTab: "القادمة",
+myActivitiesPendingTab: "الطلبات المعلقة",
+myActivitiesPastTab: "الأنشطة السابقة",
+myActivitiesUpcomingHeading: "الأنشطة القادمة",
+myActivitiesUpcomingEmpty: "ستظهر أنشطتك القادمة هنا.",
+myActivitiesPendingHeading: "الطلبات المعلقة",
+myActivitiesPendingEmpty: "ستظهر هنا الطلبات التي تنتظر اتخاذ القرار.",
+myActivitiesPastHeading: "الأنشطة السابقة",
+myActivitiesPastEmpty: "ستظهر أنشطتك السابقة هنا.",
+    organisedEyebrow: "04 / أفكارك قيد التنفيذ",
+organisedHeading: "الأنشطة التي نظمتها",
+organisedCreatePlan: "أنشئ خطة ↗",
+organisedEmpty: "ستظهر هنا الأنشطة التي نظمتها.",
+    notificationsEyebrow: "05 / ما الجديد؟",
+notificationsHeading: "الإشعارات",
+notificationsUnread: "0 غير مقروءة",
+notificationsEmpty: "ستظهر إشعاراتك هنا.",
+    galleryEyebrow: "06 / لحظات صغيرة",
+galleryHeading: "معرض صوري",
+galleryDescription: "شارك بعض الصور عن هواياتك ومشاريعك واهتماماتك.",
+galleryAdd: "+ أضف صورًا",
+galleryEmpty: "معرضك فارغ حاليًا.",
+galleryPrivacy: "أنت تتحكم في جعل معرضك عامًا أو خاصًا. تجنب رفع صور تكشف معلومات شخصية أو موقعك.",
+    savedEventsEyebrow: "07 / ليوم آخر",
+savedEventsHeading: "الفعاليات المحفوظة",
+savedEventsEmpty: "ستظهر فعالياتك المحفوظة هنا.",
+    wishlistEyebrow: "08 / ربما يومًا ما؟",
+wishlistHeading: "قائمة أمنياتي",
+wishlistEmpty: "ستظهر هنا الأنشطة التي تود رؤيتها في الجزائر العاصمة.",
+    editProfileEyebrow: "09 / اجعل ملفك يعبر عنك",
+editProfileHeading: "تعديل ملفي الشخصي",
+editProfileAbout: "نبذة عني",
+editProfileNamePlaceholder: "بماذا تحب أن يناديك الآخرون؟",
+editProfileBioPlaceholder: "عرّف المجتمع بنفسك قليلًا...",
+editProfilePublic: "ملف شخصي عام",
+editProfilePrivate: "ملف شخصي خاص",
+editProfileShowInterests: "عرض اهتماماتي في ملفي الشخصي العام",
+editProfileShowActivities: "عرض أنشطتي في ملفي الشخصي العام",
+editProfileSave: "حفظ التغييرات ✳",
+dashboardBack: "← العودة إلى الاستكشاف",
+  }
+};
 
 /* 4. HELPERS */
 
@@ -681,13 +1023,16 @@ function saveEvent(id) {
 
 function eventCard(event) {
   const saved = savedEvents.includes(event.id);
+  const hasCoordinates =
+    typeof event.lat === "number" &&
+    typeof event.lng === "number";
 
-  return `
-    <article class="event-card">
+  return `    <article class="event-card">
       <div class="event-art ${event.category}">
         ${event.icon}
         <small>ALGIERS · DZ</small>
       </div>
+
       <div class="event-body">
         <span class="event-date">${escapeHTML(event.dateLabel)}</span>
         <h3>${escapeHTML(event.title)}</h3>
@@ -695,52 +1040,80 @@ function eventCard(event) {
           <div>⌖ ${escapeHTML(event.place)}</div>
           <div>✳ ${escapeHTML(event.description)}</div>
         </div>
+
         <span class="event-price">${escapeHTML(event.price)}</span>
+
         <div class="countdown" data-countdown="${event.id}">
           ${getCountdown(event.date, event.endDate)}
         </div>
+
         <div class="event-actions">
-          <button class="small-button" data-details="${event.id}">${t("details")}</button>
+          <button class="small-button" data-details="${event.id}">
+            ${t("details")}
+          </button>
+
+          ${hasCoordinates ? `
+            <button class="small-button" data-find-map="${event.id}">
+              Find on map
+            </button>
+          ` : ""}
+
           <button class="heart-button ${saved ? "saved" : ""}"
             data-save="${event.id}" aria-label="${t("save")}">
             ${saved ? "♥" : "♡"}
           </button>
-        </div>
-      </div>
+        </div>      </div>
     </article>
   `;
 }
-
 function renderEvents() {
   const search = ($("#eventSearch")?.value || "").toLowerCase().trim();
   const category = $("#eventCategory")?.value || "all";
 
-  const filtered = events.filter(event => {
-    const matchesSearch =
-      `${event.title} ${event.place} ${event.description}`.toLowerCase().includes(search);
-    const matchesCategory = category === "all" || event.category === category;
-    return matchesSearch && matchesCategory;
-  });
+  const now = Date.now();
+
+const filtered = events.filter(event => {
+  const end = new Date(event.endDate || event.date).getTime();
+
+  const isNotEnded = !Number.isNaN(end) && now <= end;
+
+  const matchesSearch =
+    `${event.title} ${event.place} ${event.description}`
+      .toLowerCase()
+      .includes(search);
+
+  const matchesCategory =
+    category === "all" || event.category === category;
+
+  return isNotEnded && matchesSearch && matchesCategory;
+});
 
   $("#eventsGrid").innerHTML = filtered.map(eventCard).join("");
-  $("#eventCount").textContent = `${filtered.length} ${t("eventCount")}`;
+
+  $("#eventCount").textContent =
+    `${filtered.length} ${t("eventCount")}`;
+
   updateCountdowns();
 }
+function updateCountdowns() {
+  document.querySelectorAll("[data-countdown]").forEach(element => {
+    const event = events.find(
+      item => String(item.id) === String(element.dataset.countdown)
+    );
 
+    if (event) {
+      element.textContent = getCountdown(event.date, event.endDate);
+    }
+  });
+}
 function renderSaved() {
-  const chosen = events.filter(event => savedEvents.includes(event.id));
+  const chosen = events.filter(event =>
+    savedEvents.includes(event.id)
+  );
+
   $("#savedGrid").innerHTML = chosen.map(eventCard).join("");
   $("#emptySaved").hidden = chosen.length > 0;
 }
-
-function updateCountdowns() {
-  document.querySelectorAll("[data-countdown]").forEach(element => {
-    const event = events.find(item => item.id === element.dataset.countdown);
-    if (event) element.textContent = getCountdown(event.date, event.endDate);
-  });
-}
-
-
 
 /* 7. EVENT DETAILS */
 
@@ -812,6 +1185,7 @@ function closeModal() {
 }
 
 
+
 /* =========================================================
    SECTION 8 — COMMUNITY PLANS
 ========================================================= */
@@ -844,24 +1218,27 @@ async function renderCommunityPlans() {
     return;
   }
 
-  // Get the logged-in user's active registrations
+  // Get the logged-in user's registrations and tickets
   const { data: { user } } = await wkSupabase.auth.getUser();
 
   let myRegistrations = [];
-let myTickets = [];
+  let myTickets = [];
+
   if (user) {
-  const { data: tickets, error: ticketError } =
-    await wkSupabase
-      .from("activity_tickets")
-      .select("activity_id, token, checked_in_at")
-      .eq("user_id", user.id);
+    // Load the user's QR tickets
+    const { data: tickets, error: ticketError } =
+      await wkSupabase
+        .from("activity_tickets")
+        .select("activity_id, token, checked_in_at")
+        .eq("user_id", user.id);
 
-  if (ticketError) {
-    console.error("Could not load your tickets:", ticketError);
-  } else {
-    myTickets = tickets || [];
-  }
+    if (ticketError) {
+      console.error("Could not load your tickets:", ticketError);
+    } else {
+      myTickets = tickets || [];
+    }
 
+    // Load the user's active registrations
     const { data: registrations, error: registrationError } =
       await wkSupabase
         .from("registrations")
@@ -876,8 +1253,6 @@ let myTickets = [];
       );
     } else {
       myRegistrations = registrations || [];
-      console.log("MY REGISTRATIONS:", myRegistrations);
-console.log("LOGGED-IN USER:", user.id);
     }
   }
 
@@ -899,9 +1274,11 @@ console.log("LOGGED-IN USER:", user.id);
       const myRegistration = myRegistrations.find(
         registration => registration.activity_id === activity.id
       );
-const myTicket = myTickets.find(
-  ticket => ticket.activity_id === activity.id
-);
+
+      const myTicket = myTickets.find(
+        ticket => ticket.activity_id === activity.id
+      );
+
       return {
         id: activity.id,
         title: activity.title,
@@ -927,11 +1304,7 @@ const myTicket = myTickets.find(
   );
 
   communityPlans = plansWithSeats;
-console.log("COMMUNITY PLAN TICKET CHECK:", communityPlans.map(plan => ({
-  title: plan.title,
-  registrationStatus: plan.myRegistrationStatus,
-  ticket: plan.myTicket
-})));
+
   emptyMessage.hidden = true;
 
   grid.innerHTML = communityPlans.map(plan => {
@@ -956,7 +1329,10 @@ console.log("COMMUNITY PLAN TICKET CHECK:", communityPlans.map(plan => ({
     } else {
       const capacity = Math.max(0, plan.spots);
       const taken = Math.min(plan.acceptedCount, capacity);
-      const remaining = Math.max(0, capacity - plan.acceptedCount);
+      const remaining = Math.max(
+        0,
+        capacity - plan.acceptedCount
+      );
 
       const percentage = capacity > 0
         ? Math.min(100, (taken / capacity) * 100)
@@ -993,35 +1369,35 @@ console.log("COMMUNITY PLAN TICKET CHECK:", communityPlans.map(plan => ({
     // Choose the appropriate registration button
     let actionButton = "";
 
-if (plan.myRegistrationStatus === "accepted") {
-  actionButton = `
-    <button
-      class="small-button"
-      data-ticket-toggle="${escapeHTML(plan.id)}"
-      type="button"
-    >
-      View QR ticket
-    </button>
+    if (plan.myRegistrationStatus === "accepted") {
+      actionButton = `
+        <button
+          class="small-button"
+          data-ticket-toggle="${escapeHTML(plan.id)}"
+          type="button"
+        >
+          View QR ticket
+        </button>
 
-    <div
-      class="qr-ticket"
-      id="ticket-${escapeHTML(plan.id)}"
-      hidden
-    >
-      <p>Show this QR code to the activity organizer.</p>
-      <div class="qr-code"></div>
-      <small>Keep your ticket private.</small>
-    </div>
+        <div
+          class="qr-ticket"
+          id="ticket-${escapeHTML(plan.id)}"
+          hidden
+        >
+          <p>Show this QR code to the activity organizer.</p>
+          <div class="qr-code"></div>
+          <small>Keep your ticket private.</small>
+        </div>
 
-    <button
-      class="small-button"
-      data-cancel="${escapeHTML(plan.id)}"
-      type="button"
-    >
-      Cancel registration
-    </button>
-  `;
-} else if (plan.myRegistrationStatus === "requested") {
+        <button
+          class="small-button"
+          data-cancel="${escapeHTML(plan.id)}"
+          type="button"
+        >
+          Cancel registration
+        </button>
+      `;
+    } else if (plan.myRegistrationStatus === "requested") {
       actionButton = `
         <button
           class="small-button"
@@ -1039,15 +1415,13 @@ if (plan.myRegistrationStatus === "accepted") {
       `;
     } else {
       actionButton = `
-${
-  plan.myRegistrationStatus === "accepted"
-    ? `<button class="small-button" data-cancel="${escapeHTML(plan.id)}" type="button">Cancel registration</button>`
-    : plan.myRegistrationStatus === "requested"
-      ? `<button class="small-button" data-cancel="${escapeHTML(plan.id)}" type="button">Cancel request</button>`
-      : plan.participationMode === "invite_only"
-        ? `<p>Invitation required</p>`
-        : `<button class="small-button" data-join="${escapeHTML(plan.id)}" type="button">${t("join")}</button>`
-}
+        <button
+          class="small-button"
+          data-join="${escapeHTML(plan.id)}"
+          type="button"
+        >
+          ${t("join")}
+        </button>
       `;
     }
 
@@ -1227,6 +1601,9 @@ async function cancelPlan(id) {
   await renderCommunityPlans();
 }
 
+
+
+
   
 
 /* 9. STATIC PAGE TRANSLATIONS */
@@ -1373,14 +1750,175 @@ function applyStaticTranslations() {
   document.querySelectorAll(".faq-list details p").forEach((element, index) => {
     if (faqAnswers[index]) element.textContent = t(faqAnswers[index]);
   });
-
   setHTML(".contact-decoration", t("contactDecoration"));
 }
+function applyDashboardTranslations() {
+  const setText = (selector, key) => {
+    const element = document.querySelector(selector);
+    if (element) element.textContent = t(key);
+  };
 
+  setText("#dashboardProfileForm button[type='submit']", "profileSaveChanges");
 
+  setText("#profilePage a[href='#overview']", "profileOverview");
+  setText("#profilePage a[href='#interests']", "profileInterests");
+  setText("#profilePage a[href='#myActivities']", "profileMyActivities");
+  setText("#profilePage a[href='#organised']", "profileOrganised");
+  setText("#profilePage a[href='#notifications']", "profileNotifications");
+  setText("#profilePage a[href='#gallery']", "profileGallery");
+  setText("#profilePage a[href='#savedEvents']", "profileSavedEvents");
+  setText("#profilePage a[href='#wishlist']", "profileWishlist");
+  setText("#profilePage a[href='#editProfile']", "profileEdit");
+
+  setText("label[for='editDisplayName']", "profileDisplayName");
+  setText("label[for='editBio']", "profileBio");
+  setText("label[for='profileVisibility']", "profileVisibility");
+  setText("label[for='showInterests']", "profileShowInterests");
+  setText("label[for='showActivities']", "profileShowActivities");
+  setText("label[for='avatarUpload']", "profileUploadAvatar");
+  setText("label[for='galleryUpload']", "profileUploadGallery");
+    setText(".dashboard-welcome .eyebrow", "profileEyebrow");
+  setText(".dashboard-welcome p", "profileWelcomeText");
+
+  setText(".dashboard-profile-info .eyebrow", "profileYourProfile");
+  setText(".upload-avatar-button", "profileChangePicture");
+
+  setText(".dashboard-section#overview .eyebrow", "profileOverviewEyebrow");
+  setText(".dashboard-section#overview h2", "profileOverviewHeading");
+
+  setText(".dashboard-nav a[href='#editProfile']", "profileSettings");
+  setText(".dashboard-nav a[href='#gallery']", "profilePhotoGallery");
+    const welcomeHeading = document.querySelector(".dashboard-welcome h1");
+
+  if (welcomeHeading) {
+    welcomeHeading.firstChild.textContent = t("profileWelcomeHeading") + " ";
+  }
+}
 
 /* 10. LANGUAGE SWITCHER */
+function applyDashboardTranslations() {
+  const setText = (selector, key) => {
+    const element = document.querySelector(selector);
+    if (element) element.textContent = t(key);
+  };
 
+  const setPlaceholder = (selector, key) => {
+    const element = document.querySelector(selector);
+    if (element) element.placeholder = t(key);
+  };
+// Overview statistics
+setText("#overview .dashboard-stat:nth-child(1) span", "overviewUpcoming");
+setText("#overview .dashboard-stat:nth-child(2) span", "profileOrganised");
+setText("#overview .dashboard-stat:nth-child(3) span", "overviewAttended");
+setText("#overview .dashboard-stat:nth-child(4) span", "overviewSaved");  // Profile navigation
+  setText("#profilePage a[href='#overview']", "profileOverview");
+  setText("#profilePage a[href='#interests']", "profileInterests");  setText("#profilePage a[href='#myActivities']", "profileMyActivities");
+  setText("#profilePage a[href='#organised']", "profileOrganised");
+  setText("#profilePage a[href='#notifications']", "profileNotifications");
+  setText("#profilePage a[href='#gallery']", "profileGallery");
+  setText("#profilePage a[href='#savedEvents']", "profileSavedEvents");
+  setText("#profilePage a[href='#wishlist']", "profileWishlist");
+  setText("#profilePage a[href='#editProfile']", "profileEdit");
+
+  // Profile editing
+  setText("#dashboardProfileForm button[type='submit']", "profileSaveChanges");
+  setText("label[for='editDisplayName']", "profileDisplayName");
+  setText("label[for='editBio']", "profileBio");
+  setText("label[for='profileVisibility']", "profileVisibility");
+  setText("label[for='showInterests']", "profileShowInterests");
+  setText("label[for='showActivities']", "profileShowActivities");
+  setText("label[for='avatarUpload']", "profileUploadAvatar");
+  setText("label[for='galleryUpload']", "profileUploadGallery");
+  // Profile headings
+  setText(".dashboard-welcome .eyebrow", "profileEyebrow");
+  setText(".dashboard-welcome p", "profileWelcomeText");
+  setText(".dashboard-profile-info .eyebrow", "profileYourProfile");
+  setText(".upload-avatar-button", "profileChangePicture");
+  setText(".dashboard-section#overview .eyebrow", "profileOverviewEyebrow");
+  setText(".dashboard-section#overview h2", "profileOverviewHeading");
+  setText(".dashboard-nav a[href='#editProfile']", "profileSettings");
+  setText(".dashboard-nav a[href='#gallery']", "profilePhotoGallery");
+
+  const welcomeHeading = document.querySelector(".dashboard-welcome h1");
+  if (welcomeHeading && welcomeHeading.firstChild) {    welcomeHeading.firstChild.textContent =      t("profileWelcomeHeading") + " ";
+
+      // My activities
+  setText("#myActivities .section-heading .eyebrow", "myActivitiesEyebrow");
+  setText("#myActivities .section-heading h2", "myActivitiesHeading");
+
+  setText("#myActivities .dashboard-tabs a[href='#upcomingActivities']", "myActivitiesUpcomingTab");
+  setText("#myActivities .dashboard-tabs a[href='#pendingActivities']", "myActivitiesPendingTab");
+  setText("#myActivities .dashboard-tabs a[href='#pastActivities']", "myActivitiesPastTab");
+
+  setText("#upcomingActivities h3", "myActivitiesUpcomingHeading");
+  setText("#upcomingActivityList p", "myActivitiesUpcomingEmpty");
+
+  setText("#pendingActivities h3", "myActivitiesPendingHeading");
+  setText("#pendingActivityList p", "myActivitiesPendingEmpty");
+  setText("#pastActivities h3", "myActivitiesPastHeading");
+  setText("#pastActivityList p", "myActivitiesPastEmpty");
+
+      // Organised activities
+  setText("#organised .section-heading .eyebrow", "organisedEyebrow");
+  setText("#organised .section-heading h2", "organisedHeading");
+  setText("#organised .dashboard-text-link", "organisedCreatePlan");
+  setText("#organisedActivityList p", "organisedEmpty");
+
+      // Notifications
+  setText("#notifications .section-heading .eyebrow", "notificationsEyebrow");
+  setText("#notifications .section-heading h2", "notificationsHeading");
+  setText("#unreadNotificationCount", "notificationsUnread");
+  setText("#notificationList p", "notificationsEmpty");
+
+      // Photo gallery
+  setText("#gallery .section-heading .eyebrow", "galleryEyebrow");
+  setText("#gallery .section-heading h2", "galleryHeading");
+  setText("#gallery .dashboard-content-card > p:first-child", "galleryDescription");
+  setText("#gallery label[for='galleryUpload']", "galleryAdd");
+  setText("#profileGallery p", "galleryEmpty");
+  setText("#gallery .form-footnote", "galleryPrivacy");
+
+      // Saved events
+  setText("#savedEvents .section-heading .eyebrow", "savedEventsEyebrow");
+  setText("#savedEvents .section-heading h2", "savedEventsHeading");
+  setText("#dashboardSavedEvents p", "savedEventsEmpty");
+
+     // Wishlist
+  setText("#wishlist .section-heading .eyebrow", "wishlistEyebrow");
+  setText("#wishlist .section-heading h2", "wishlistHeading");
+  setText("#wishlistList p", "wishlistEmpty");
+
+     // Edit profile
+  setText("#editProfile .section-heading .eyebrow", "editProfileEyebrow");
+  setText("#editProfile .section-heading h2", "editProfileHeading");
+  setText("label[for='editBio']", "editProfileAbout");
+
+  setPlaceholder("#editDisplayName", "editProfileNamePlaceholder");
+  setPlaceholder("#editBio", "editProfileBioPlaceholder");
+
+  setText("#profileVisibility option[value='public']", "editProfilePublic");
+  setText("#profileVisibility option[value='private']", "editProfilePrivate");
+
+  setText("label[for='showInterests']", "editProfileShowInterests");
+  setText("label[for='showActivities']", "editProfileShowActivities");
+
+  setText("#dashboardProfileForm button[type='submit']", "editProfileSave");
+  setText(".dashboard-back-link a", "dashboardBack");     
+  }
+  
+
+  // Interests
+  setText("#interests .section-heading h2", "profileInterests");
+  setText("#interests .interests-manager > h3", "interestsFollowing");
+  setText("#interests .interests-manager > .form-footnote", "interestsIntro");
+  setText("#interests .interest-search-area h3", "interestsExplore");
+  setText("#interests .interest-create-area h3", "interestsCreateHeading");
+  setText("#interests .interest-create-area > p", "interestsCreateText");
+  setText("#createInterestForm button", "interestsCreateButton");
+
+  setPlaceholder("#interestSearch", "interestsSearch");
+  setPlaceholder("#customInterestName", "interestsCreatePlaceholder");
+}
 function setLanguage(language) {
   const selectedLanguage = translations[language] ? language : "fr";
 
@@ -1397,7 +1935,9 @@ function setLanguage(language) {
   });
 
   applyStaticTranslations();
-  renderEvents();
+applyDashboardTranslations();
+  
+renderEvents();
   renderSaved();
   renderCommunityPlans();
 
@@ -1448,8 +1988,6 @@ $("#closePlanForm").addEventListener("click", () => {
 $("#planForm").addEventListener("submit", createPlan);
 
 
-/* 13. EVENT BUTTONS */
-
 
 /* =========================================================
    SECTION 13 — EVENT BUTTONS
@@ -1496,11 +2034,14 @@ const ticketButton = target.closest("[data-ticket-toggle]");
 
   const qrContainer = ticketBox?.querySelector(".qr-code");
 
-  if (!plan?.myTicket || !ticketBox || !qrContainer) {
-    alert("Your QR ticket could not be loaded.");
-    return;
-  }
-
+if (!plan?.myTicket || !ticketBox || !qrContainer) {
+  alert(
+    "Ticket: " + (plan?.myTicket ? "FOUND" : "MISSING") +
+    "\nTicket box: " + (ticketBox ? "FOUND" : "MISSING") +
+    "\nQR container: " + (qrContainer ? "FOUND" : "MISSING")
+  );
+  return;
+}
   ticketBox.hidden = !ticketBox.hidden;
 
   if (!ticketBox.hidden && !qrContainer.hasChildNodes()) {
@@ -1570,8 +2111,7 @@ function setupMap() {
         href="https://www.google.com/maps/dir/?api=1&destination=${event.lat},${event.lng}&travelmode=walking"
         target="_blank"
         rel="noopener noreferrer"
-      >
-        Walking ↗
+      >        Walking ↗
       </a>
 
       <a
@@ -1594,13 +2134,53 @@ function setupMap() {
 `);
 
 
-    mapMarkers.push(marker);
+    mapMarkers.push({
+  eventId: event.id,
+  marker: marker
+});
+
+}); // Closes events.forEach()
+
+setTimeout(() => {
+  map.invalidateSize();
+}, 300);
+
+} // Closes setupMap()
+
+document.addEventListener("click", event => {
+  const button = event.target.closest("[data-find-map]");
+  if (!button) return;
+
+  const eventId = button.dataset.findMap;
+
+  const markerData = mapMarkers.find(
+    item => String(item.eventId) === String(eventId)
+  );
+
+  if (!markerData) {
+    console.warn("No map marker found for event:", eventId);
+    return;
+  }
+
+  const mapSection = document.querySelector("#mapSection");
+
+  mapSection?.scrollIntoView({
+    behavior: "smooth",
+    block: "start"
   });
 
   setTimeout(() => {
     map.invalidateSize();
-  }, 300);
-}
+
+    map.setView(
+      markerData.marker.getLatLng(),
+      16,
+      { animate: true }
+    );
+
+    markerData.marker.openPopup();
+  }, 400);
+});
 
 
 /* 15. START EVERYTHING */
@@ -1976,13 +2556,11 @@ function dashboardUpdateStats() {
   const upcoming = dashboardRegistrations.filter(item => {
     const activity = item.activity;
     return activity &&
-      ["accepted"].includes(item.status) &&
-      new Date(activity.start_at).getTime() >= now;
+      ["accepted"].includes(item.status) &&      new Date(activity.start_at).getTime() >= now;
   });
 
   const pending = dashboardRegistrations.filter(item =>
-    item.status === "requested"
-  );
+    item.status === "requested"  );
 
   const past = dashboardRegistrations.filter(item => {
     const activity = item.activity;
@@ -2001,6 +2579,7 @@ function dashboardUpdateStats() {
   setNumber("savedCount", savedEvents.length);
 }
 
+
 function dashboardRenderRegistrations() {
   const upcoming = [];
   const pending = [];
@@ -2010,15 +2589,31 @@ function dashboardRenderRegistrations() {
     const activity = registration.activity;
     if (!activity) return;
 
-    const end = new Date(activity.end_at || activity.start_at).getTime();
-    const now = Date.now();
+    const end = new Date(
+      activity.end_at || activity.start_at
+    ).getTime();
 
-    if (end < now) {
+    if (!Number.isNaN(end) && end < Date.now()) {
       past.push(activity);
     } else if (registration.status === "requested") {
       pending.push(activity);
     } else if (registration.status === "accepted") {
       upcoming.push(activity);
+    }
+  });
+
+  // Add ended activities organised by the current user.
+  dashboardActivities.forEach(activity => {
+    const end = new Date(
+      activity.end_at || activity.start_at
+    ).getTime();
+
+    if (
+      !Number.isNaN(end) &&
+      end < Date.now() &&
+      !past.some(item => item.id === activity.id)
+    ) {
+      past.push(activity);
     }
   });
 
@@ -2057,12 +2652,23 @@ function dashboardRenderOrganised() {
   const container = $("#organisedActivityList");
   if (!container) return;
 
-  container.innerHTML = dashboardActivities.length
-    ? dashboardActivities.map(activity =>
+  const now = Date.now();
+
+  const activeActivities = dashboardActivities.filter(activity => {
+    const end = new Date(
+      activity.end_at || activity.start_at
+    ).getTime();
+
+    return Number.isNaN(end) || end >= now;
+  });
+
+  container.innerHTML = activeActivities.length
+    ? activeActivities.map(activity =>
         dashboardActivityCard(activity, activity.status || "Organised")
       ).join("")
-    : dashboardEmpty("You haven't organised an activity yet.");
+    : dashboardEmpty("You haven't organised an upcoming activity yet.");
 }
+
 
 function dashboardRenderNotifications() {
   const container = $("#notificationList");
@@ -2070,8 +2676,7 @@ function dashboardRenderNotifications() {
 
   const unread = dashboardNotifications.filter(item => !item.read_at).length;
 
-  const count = $("#unreadNotificationCount");
-  if (count) count.textContent = `${unread} unread`;
+  const count = $("#unreadNotificationCount");  if (count) count.textContent = `${unread} unread`;
 
   container.innerHTML = dashboardNotifications.length
     ? dashboardNotifications.map(notification => `
@@ -2134,6 +2739,189 @@ async function dashboardLoadProfile() {
 
   dashboardMessage("");
 }
+async function dashboardLoadInterests() {
+  const interestList = $("#interestList");
+  const availableList = $("#availableInterestList");
+
+  if (!currentUser || !interestList || !availableList) return;
+
+  interestList.innerHTML = "<p>Loading your interests...</p>";
+  availableList.innerHTML = "<p>Loading available interests...</p>";
+
+  const { data: tags, error: tagsError } = await wkSupabase
+    .from("tags")
+    .select("id, name, slug")
+    .order("name");
+
+  if (tagsError) {
+    console.error("Could not load tags:", tagsError.message);
+    availableList.innerHTML = "<p>Couldn't load interests.</p>";
+    return;
+  }
+
+  const { data: subscriptions, error: subscriptionsError } = await wkSupabase
+    .from("user_interests")
+    .select("tag_id")
+    .eq("user_id", currentUser.id);
+
+  if (subscriptionsError) {
+    console.error("Could not load your interests:", subscriptionsError.message);
+    interestList.innerHTML = "<p>Couldn't load your interests.</p>";
+    return;
+  }
+
+  const followedIds = new Set(
+    (subscriptions || []).map(item => String(item.tag_id))
+  );
+
+  const followedTags = (tags || []).filter(tag =>
+    followedIds.has(String(tag.id))
+  );
+
+  interestList.innerHTML = followedTags.length
+    ? followedTags.map(tag =>
+        `<span class="interest-tag">${escapeHTML(tag.name)}</span>`
+      ).join("")
+    : "<p>You haven't followed any interests yet.</p>";
+
+  availableList.innerHTML = (tags || []).length
+    ? tags.map(tag => {
+        const isFollowing = followedIds.has(String(tag.id));
+
+        return `
+          <button
+            type="button"
+            class="interest-option"
+            data-interest-id="${escapeHTML(tag.id)}"
+            data-following="${isFollowing}"
+          >
+            ${escapeHTML(tag.name)}
+            ${isFollowing ? "Following" : "+ Follow"}
+          </button>
+        `;
+      }).join("")
+    : "<p>No interests available yet.</p>";
+}
+$("#availableInterestList")?.addEventListener("click", async (event) => {
+  const button = event.target.closest("[data-interest-id]");
+  if (!button || !currentUser) return;
+
+  const tagId = Number(button.dataset.interestId);
+  const isFollowing = button.dataset.following === "true";
+
+  button.disabled = true;
+
+  try {
+    if (isFollowing) {
+      const { error } = await wkSupabase
+        .from("user_interests")
+        .delete()
+        .eq("user_id", currentUser.id)
+        .eq("tag_id", tagId);
+
+      if (error) throw error;
+    } else {
+      const { error } = await wkSupabase
+        .from("user_interests")
+        .insert({
+          user_id: currentUser.id,
+          tag_id: tagId
+        });
+
+      if (error) throw error;
+    }
+
+    await dashboardLoadInterests();
+
+  } catch (error) {
+    console.error("Interest update failed:", error.message);
+
+    const message = $("#interestMessage");
+    if (message) {
+      message.textContent = "Couldn't update that interest. Please try again.";
+    }
+
+    button.disabled = false;
+  }
+});
+
+$("#createInterestForm")?.addEventListener("submit", async (event) => {
+  event.preventDefault();
+
+  if (!currentUser) return;
+
+  const input = $("#customInterestName");
+  const message = $("#interestMessage");
+  const name = input.value.trim();
+
+  if (name.length < 2 || name.length > 40) {
+    message.textContent = "Please enter 2–40 characters.";
+    return;
+  }
+
+  const button = $("#createInterestForm button");
+  button.disabled = true;
+  message.textContent = "";
+
+  try {
+    // Create a consistent slug for the tag.
+    const slug = name.toLowerCase().trim().replace(/\s+/g, "-");
+
+    // Check whether this tag already exists.
+    const { data: existingTag, error: lookupError } = await wkSupabase
+      .from("tags")
+      .select("id")
+      .eq("slug", slug)
+      .maybeSingle();
+
+    if (lookupError) throw lookupError;
+
+    let tagId;
+
+    if (existingTag) {
+      tagId = existingTag.id;
+    } else {
+      // Create a shared custom tag.
+      const { data: newTag, error: createError } = await wkSupabase
+        .from("tags")
+        .insert({
+          name,
+          slug,
+          created_by: currentUser.id,
+          is_predefined: false
+        })
+        .select("id")
+        .single();
+
+      if (createError) throw createError;
+
+      tagId = newTag.id;
+    }
+
+    // Follow the new or existing tag.
+    const { error: followError } = await wkSupabase
+      .from("user_interests")
+      .insert({
+        user_id: currentUser.id,
+        tag_id: tagId
+      });
+
+    if (followError && followError.code !== "23505") {
+      throw followError;
+    }
+
+    input.value = "";
+    message.textContent = t("interestsCreateSuccess");
+
+    await dashboardLoadInterests();
+
+  } catch (error) {
+    console.error("Interest creation failed:", error);
+    message.textContent = t("interestsUpdateError");
+  } finally {
+    button.disabled = false;
+  }
+});
 
 async function dashboardLoadActivities() {
   if (!currentUser) return;
@@ -2227,10 +3015,11 @@ async function loadDashboard() {
   dashboardSavedEvents();
   dashboardUpdateStats();
 
-  await Promise.all([
+    await Promise.all([
     dashboardLoadProfile(),
     dashboardLoadActivities(),
-    dashboardLoadNotifications()
+    dashboardLoadNotifications(),
+    dashboardLoadInterests()
   ]);
 }
 
@@ -2416,7 +3205,7 @@ $("#avatarUpload")?.addEventListener("change", async (event) => {
     const filePath = `${currentUser.id}/${Date.now()}.${extension}`;
 
     const { error: uploadError } = await wkSupabase.storage
-      .from("avatars")
+      .from("Avatars")
       .upload(filePath, file, {
         contentType: file.type,
         upsert: false
@@ -2425,11 +3214,10 @@ $("#avatarUpload")?.addEventListener("change", async (event) => {
     if (uploadError) throw uploadError;
 
     const { data: publicUrlData } = wkSupabase.storage
-      .from("avatars")
+      .from("Avatars")
       .getPublicUrl(filePath);
 
     const avatarUrl = publicUrlData.publicUrl;
-
     const { error: profileError } = await wkSupabase
       .from("profiles")
       .update({ avatar_url: avatarUrl })
@@ -2439,8 +3227,7 @@ $("#avatarUpload")?.addEventListener("change", async (event) => {
 
     dashboardProfile = {
       ...(dashboardProfile || {}),
-      avatar_url: avatarUrl
-    };
+      avatar_url: avatarUrl    };
 
     const avatar = $("#dashboardAvatar");
     if (avatar) {
@@ -2478,8 +3265,7 @@ $("#showActivities")?.addEventListener("change", () => {
 $("#interestList").innerHTML =
   dashboardEmpty("Interest selection hasn't been set up yet.");
 
-$("#wishlistList").innerHTML =
-  dashboardEmpty("Your wishlist feature is coming soon.");
+$("#wishlistList").innerHTML =  dashboardEmpty("Your wishlist feature is coming soon.");
 
 // Initial page state.
 if (window.location.hash === "#profile" || isDashboardHash(window.location.hash)) {
@@ -2490,3 +3276,25 @@ if (window.location.hash === "#profile" || isDashboardHash(window.location.hash)
 
 setupMap();
 console.log("WESH KAYEN: Profile dashboard connected.");
+wkSupabase.auth.getSession().then(({ data, error }) => {  const check = document.createElement("div");
+
+  check.style.cssText = `
+    position: fixed;
+    bottom: 20px;
+    left: 10px;
+    z-index: 999999;
+    background: #222;
+    color: white;
+    padding: 14px;
+    border-radius: 10px;
+    font-size: 13px;
+    max-width: 90%;
+    overflow-wrap: anywhere;
+  `;
+
+  check.textContent = error
+    ? "Session error: " + error.message
+    : "Logged-in user: " + (data.session?.user?.id ?? "No active session");
+
+  document.body.appendChild(check);
+});
