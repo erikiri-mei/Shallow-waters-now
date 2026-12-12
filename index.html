@@ -469,19 +469,60 @@
       </section>
 
       <!-- INTERESTS -->
-      <section class="dashboard-section" id="interests">
-        <div class="section-heading">
-          <div>
-            <span class="eyebrow">02 / WHAT YOU LOVE</span>
-            <h2>My interests</h2>
-          </div>
-          <a href="#editProfile" class="dashboard-text-link">Edit interests ↗</a>
-        </div>
+<section class="dashboard-section" id="interests">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">02 / WHAT YOU LOVE</span>
+      <h2>My interests</h2>
+    </div>
+  </div>
 
-        <div class="dashboard-content-card">
-          <p id="interestList">Your selected interests will appear here.</p>
-        </div>
-      </section>
+  <div class="dashboard-content-card interests-manager">
+    <h3>Interests I follow</h3>
+    <p class="form-footnote">
+      Choose the topics you're interested in.
+      Your interests are private by default.
+    </p>
+
+    <div id="interestList" class="interest-list">
+      <p>Your selected interests will appear here.</p>
+    </div>
+
+    <div class="interest-search-area">
+      <h3>Explore interests</h3>
+      <input
+        type="search"
+        id="interestSearch"
+        placeholder="Search interests..."
+        aria-label="Search interests"
+      >
+      <div id="availableInterestList" class="available-interest-list">
+        <p>Loading interests...</p>
+      </div>
+    </div>
+
+    <div class="interest-create-area">
+      <h3>Can't find your interest?</h3>
+      <p>Create a custom tag for everyone to discover.</p>
+
+      <form id="createInterestForm">
+        <input
+          type="text"
+          id="customInterestName"
+          maxlength="40"
+          minlength="2"
+          placeholder="e.g. Cosplay, Indie films..."
+          required
+        >
+        <button type="submit" class="button button-red">
+          + Create interest
+        </button>
+      </form>
+
+      <p id="interestMessage" class="account-message" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
 
       <!-- MY ACTIVITIES -->
       <section class="dashboard-section" id="myActivities">
