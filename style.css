@@ -1887,3 +1887,218 @@ html[dir="rtl"] .dashboard-notification.unread {
   position: relative;
   z-index: 2;
 }
+
+
+/* =================================
+   COMMUNITY WISHLIST
+================================= */
+
+.wishlist-intro {
+  color: var(--muted);
+  line-height: 1.8;
+  margin-bottom: 25px;
+}
+
+.wishlist-create {
+  padding: 22px;
+  background: #f4eadf;
+  border: 1px solid #d8c4ae;
+  border-radius: 12px;
+  margin-bottom: 35px;
+}
+
+.wishlist-create h3,
+.wishlist-results h3 {
+  font-family: "Playfair Display", serif;
+  color: var(--ink);
+  font-size: 23px;
+  margin: 0 0 18px;
+}
+
+#wishForm .form-group {
+  margin-bottom: 16px;
+}
+
+#wishForm label {
+  display: block;
+  margin-bottom: 7px;
+  color: #654b3b;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+#wishForm input,
+#wishForm textarea,
+#wishForm select {
+  width: 100%;
+  padding: 12px 14px;
+  background: #fffaf5;
+  border: 1px solid #d8c4ae;
+  border-radius: 10px;
+  color: var(--ink);
+  font: inherit;
+  font-size: 13px;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+#wishForm input:focus,
+#wishForm textarea:focus,
+#wishForm select:focus {
+  outline: none;
+  border-color: #b9785c;
+  box-shadow: 0 0 0 3px rgba(185,120,92,.13);
+}
+
+#wishForm textarea {
+  resize: vertical;
+  min-height: 100px;
+}
+
+.wishlist-form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 18px;
+}
+
+#wishSubmitButton,
+#wishCancelEdit {
+  padding: 11px 18px;
+  border: 1px solid #b9785c;
+  border-radius: 30px;
+  background: #b9785c;
+  color: #fffaf5;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+#wishCancelEdit {
+  background: transparent;
+  color: #765c49;
+  border-color: #d8c4ae;
+}
+
+#wishSubmitButton:hover,
+#wishCancelEdit:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 10px rgba(90,60,40,.12);
+}
+
+#wishFormMessage {
+  min-height: 18px;
+  margin: 12px 0 0;
+  color: var(--teal);
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+#wishFormMessage.error {
+  color: var(--red);
+}
+
+/* Published wishes */
+
+#wishlistList {
+  display: grid;
+  gap: 15px;
+  margin-top: 18px;
+}
+
+.wish-card {
+  padding: 20px;
+  background: #fffaf5;
+  border: 1px solid #d8c4ae;
+  border-radius: 12px;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+
+.wish-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(90,60,40,.08);
+}
+
+.wish-card h4 {
+  margin: 10px 0;
+  color: var(--ink);
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+}
+
+.wish-card p {
+  color: var(--muted);
+  font-size: 13px;
+  line-height: 1.8;
+  overflow-wrap: anywhere;
+}
+
+.wish-category {
+  display: inline-block;
+  padding: 6px 12px;
+  background: #ead8c5;
+  border: 1px solid #d8bda4;
+  border-radius: 30px;
+  color: #654b3b;
+  font-size: 11px;
+  font-weight: 700;
+}
+
+.wish-location {
+  color: var(--teal);
+  font-size: 12px;
+  margin-top: 12px;
+}
+
+.wish-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin-top: 15px;
+}
+
+.wish-actions button {
+  padding: 8px 14px;
+  border: 1px solid #d8c4ae;
+  border-radius: 30px;
+  background: #f4eadf;
+  color: #765c49;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all .2s ease;
+}
+
+.wish-actions button:hover {
+  background: #ead8c5;
+  transform: translateY(-2px);
+}
+
+.wish-actions .wish-delete {
+  color: var(--red);
+}
+
+.wish-date {
+  color: var(--muted);
+  font-size: 11px;
+  margin-top: 12px;
+}
+
+@media (max-width: 520px) {
+  .wishlist-create {
+    padding: 17px;
+  }
+
+  .wish-card {
+    padding: 16px;
+  }
+
+  .wishlist-form-actions button {
+    width: 100%;
+  }
+}
+
+html[dir="rtl"] .wish-actions,
+html[dir="rtl"] .wishlist-form-actions {
+  justify-content: flex-start;
+}
