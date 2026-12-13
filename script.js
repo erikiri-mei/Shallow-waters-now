@@ -443,9 +443,34 @@ galleryPrivacy: "You control whether your gallery is public or private. Avoid up
     savedEventsEyebrow: "07 / FOR ANOTHER DAY",
 savedEventsHeading: "Saved events",
 savedEventsEmpty: "Your saved events will appear here.",
-    wishlistEyebrow: "08 / SOMEDAY, MAYBE?",
+wishlistEyebrow: "08 / SOMEDAY, MAYBE?",
 wishlistHeading: "My wishlist",
-wishlistEmpty: "Activities you'd love to see in Algiers will appear here.",
+wishlistEmpty: "No community wishes yet. Be the first to share an idea!",
+
+wishlistIntro: "What activities would you love to see happen in Algiers? Share your ideas with the community.",wishlistCreateHeading: "Suggest an activity",
+wishlistCommunityHeading: "Community wishes",
+
+wishlistTitleLabel: "Activity title",
+wishlistDescriptionLabel: "Description",
+wishlistCategoryLabel: "Category",
+wishlistLocationLabel: "Preferred location",
+
+wishlistTitlePlaceholder: "e.g. Pottery workshops in Algiers",
+wishlistDescriptionPlaceholder: "Describe the activity you'd love to see...",
+wishlistLocationPlaceholder: "e.g. Algiers, Bab El Oued...",
+
+wishlistPublish: "Publish wish",
+wishlistCancel: "Cancel",
+    wishlistChooseCategory: "Choose a category",
+wishlistCatCulture: "Culture",
+wishlistCatMusic: "Music",
+wishlistCatSports: "Sports",
+wishlistCatFood: "Food",
+wishlistCatTechnology: "Technology",
+wishlistCatArt: "Art",
+wishlistCatOutdoors: "Outdoors",
+wishlistCatOther: "Other",
+wishlistLoading: "Loading wishes...",
     editProfileEyebrow: "09 / MAKE IT YOURS",
 editProfileHeading: "Edit my profile",
 editProfileAbout: "About me",
@@ -651,8 +676,7 @@ interestsFollowingButton: "✓ Abonné",
 interestsCreatePlaceholder: "Ex. : Cosplay, cinéma indépendant...",
 interestsCreateSuccess: "Centre d'intérêt créé avec succès !",
 interestsUpdateError: "Impossible de modifier cet abonnement. Réessaie.",
-    profileEyebrow: "VOTRE ESPACE WESH KAYEN ?",
-    profileWelcomeHeading: "Bon retour,",    profileWelcomeText: "Vos activités, vos centres d'intérêt, votre petit coin d'Alger.",    profileYourProfile: "VOTRE PROFIL",
+    profileEyebrow: "VOTRE ESPACE WESH KAYEN ?",    profileWelcomeHeading: "Bon retour,",    profileWelcomeText: "Vos activités, vos centres d'intérêt, votre petit coin d'Alger.",    profileYourProfile: "VOTRE PROFIL",
     profileChangePicture: "Changer la photo",
     profileOverviewEyebrow: "01 / VOTRE ACTIVITÉ",
     profileOverviewHeading: "Votre aperçu",
@@ -690,7 +714,33 @@ savedEventsHeading: "Événements enregistrés",
 savedEventsEmpty: "Vos événements enregistrés apparaîtront ici.",
     wishlistEyebrow: "08 / UN JOUR, PEUT-ÊTRE ?",
 wishlistHeading: "Ma liste de souhaits",
-wishlistEmpty: "Les activités que vous aimeriez découvrir à Alger apparaîtront ici.",
+wishlistEmpty: "Aucun souhait pour le moment. Soyez le premier à partager une idée !",
+
+wishlistIntro: "Quelles activités aimeriez-vous voir proposées à Alger ? Partagez vos idées avec la communauté.",
+wishlistCreateHeading: "Proposer une activité",
+wishlistCommunityHeading: "Les souhaits de la communauté",
+
+wishlistTitleLabel: "Titre de l'activité",
+wishlistDescriptionLabel: "Description",
+wishlistCategoryLabel: "Catégorie",
+wishlistLocationLabel: "Lieu souhaité",
+
+wishlistTitlePlaceholder: "Ex. : Ateliers de poterie à Alger",
+wishlistDescriptionPlaceholder: "Décrivez l'activité que vous aimeriez voir organisée...",
+wishlistLocationPlaceholder: "Ex. : Alger, Bab El Oued...",
+
+wishlistPublish: "Publier mon souhait",
+wishlistCancel: "Annuler",
+    wishlistChooseCategory: "Choisir une catégorie",
+wishlistCatCulture: "Culture",
+wishlistCatMusic: "Musique",
+wishlistCatSports: "Sports",
+wishlistCatFood: "Gastronomie",
+wishlistCatTechnology: "Technologie",
+wishlistCatArt: "Art",
+wishlistCatOutdoors: "Activités en plein air",
+wishlistCatOther: "Autre",
+wishlistLoading: "Chargement des souhaits...",
     editProfileEyebrow: "09 / PERSONNALISEZ VOTRE ESPACE",
 editProfileHeading: "Modifier mon profil",
 editProfileAbout: "À propos de moi",
@@ -933,7 +983,33 @@ savedEventsHeading: "الفعاليات المحفوظة",
 savedEventsEmpty: "ستظهر فعالياتك المحفوظة هنا.",
     wishlistEyebrow: "08 / ربما يومًا ما؟",
 wishlistHeading: "قائمة أمنياتي",
-wishlistEmpty: "ستظهر هنا الأنشطة التي تود رؤيتها في الجزائر العاصمة.",
+wishlistEmpty: "لا توجد أمنيات بعد. كن أول من يشارك فكرة!",
+
+wishlistIntro: "ما الأنشطة التي تتمنى أن تُنظَّم في الجزائر العاصمة؟ شارك أفكارك مع المجتمع.",
+wishlistCreateHeading: "اقترح نشاطًا",
+wishlistCommunityHeading: "أمنيات المجتمع",
+
+wishlistTitleLabel: "عنوان النشاط",
+wishlistDescriptionLabel: "الوصف",
+wishlistCategoryLabel: "الفئة",
+wishlistLocationLabel: "الموقع المفضّل",
+
+wishlistTitlePlaceholder: "مثال: ورشات للفخار في الجزائر العاصمة",
+wishlistDescriptionPlaceholder: "صف النشاط الذي تتمنى تنظيمه...",
+wishlistLocationPlaceholder: "مثال: الجزائر العاصمة، باب الوادي...",
+
+wishlistPublish: "انشر الأمنية",
+wishlistCancel: "إلغاء",
+    wishlistChooseCategory: "اختر فئة",
+wishlistCatCulture: "الثقافة",
+wishlistCatMusic: "الموسيقى",
+wishlistCatSports: "الرياضة",
+wishlistCatFood: "الطعام",
+wishlistCatTechnology: "التكنولوجيا",
+wishlistCatArt: "الفنون",
+wishlistCatOutdoors: "الأنشطة الخارجية",
+wishlistCatOther: "أخرى",
+wishlistLoading: "جارٍ تحميل الأمنيات...",
     editProfileEyebrow: "09 / اجعل ملفك يعبر عنك",
 editProfileHeading: "تعديل ملفي الشخصي",
 editProfileAbout: "نبذة عني",
@@ -1884,9 +1960,25 @@ setText("#overview .dashboard-stat:nth-child(4) span", "overviewSaved");  // Pro
   setText("#dashboardSavedEvents p", "savedEventsEmpty");
 
      // Wishlist
-  setText("#wishlist .section-heading .eyebrow", "wishlistEyebrow");
-  setText("#wishlist .section-heading h2", "wishlistHeading");
-  setText("#wishlistList p", "wishlistEmpty");
+setText("#wishlist .section-heading .eyebrow", "wishlistEyebrow");
+setText("#wishlist .section-heading h2", "wishlistHeading");
+
+setText(".wishlist-intro", "wishlistIntro");
+setText(".wishlist-create h3", "wishlistCreateHeading");
+setText(".wishlist-results h3", "wishlistCommunityHeading");
+
+setText("label[for='wishTitle']", "wishlistTitleLabel");
+setText("label[for='wishDescription']", "wishlistDescriptionLabel");
+setText("label[for='wishCategory']", "wishlistCategoryLabel");
+setText("label[for='wishLocation']", "wishlistLocationLabel");
+
+setPlaceholder("#wishTitle", "wishlistTitlePlaceholder");
+setPlaceholder("#wishDescription", "wishlistDescriptionPlaceholder");
+setPlaceholder("#wishLocation", "wishlistLocationPlaceholder");
+
+setText("#wishSubmitButton", "wishlistPublish");
+setText("#wishCancelEdit", "wishlistCancel");
+
 
      // Edit profile
   setText("#editProfile .section-heading .eyebrow", "editProfileEyebrow");
