@@ -641,21 +641,106 @@
         </div>
       </section>
 
-      <!-- WISHLIST -->
-      <section class="dashboard-section" id="wishlist">
-        <div class="section-heading">
-          <div>
-            <span class="eyebrow">08 / SOMEDAY, MAYBE?</span>
-            <h2>My wishlist</h2>
-          </div>
+      
+<!-- WISHLIST -->
+<section class="dashboard-section" id="wishlist">
+  <div class="section-heading">
+    <div>
+      <span class="eyebrow">08 / SOMEDAY, MAYBE?</span>
+      <h2>My wishlist</h2>
+    </div>
+  </div>
+
+  <div class="dashboard-content-card">
+
+    <p class="wishlist-intro">
+      What activities would you love to see happen in Algiers?
+      Share your ideas with the community.
+    </p>
+
+    <!-- Create a wish -->
+    <div class="wishlist-create">
+      <h3>Suggest an activity</h3>
+
+      <form id="wishForm">
+
+        <div class="form-group">
+          <label for="wishTitle">Activity title</label>
+          <input
+            type="text"
+            id="wishTitle"
+            maxlength="100"
+            placeholder="e.g. Pottery workshops in Algiers"
+            required
+          >
         </div>
 
-        <div class="dashboard-content-card">
-          <div id="wishlistList">
-            <p>Activities you'd love to see in Algiers will appear here.</p>
-          </div>
+        <div class="form-group">
+          <label for="wishDescription">Description</label>
+          <textarea
+            id="wishDescription"
+            maxlength="1000"
+            rows="4"
+            placeholder="Describe the activity you'd love to see..."
+            required
+          ></textarea>
         </div>
-      </section>
+
+        <div class="form-group">
+          <label for="wishCategory">Category</label>
+<select id="wishCategory" required>
+  <option value="" data-i18n="wishlistChooseCategory">Choose a category</option>
+  <option value="Culture" data-i18n="wishlistCatCulture">Culture</option>
+  <option value="Music" data-i18n="wishlistCatMusic">Music</option>
+  <option value="Sports" data-i18n="wishlistCatSports">Sports</option>
+  <option value="Food" data-i18n="wishlistCatFood">Food</option>
+  <option value="Technology" data-i18n="wishlistCatTechnology">Technology</option>
+  <option value="Art" data-i18n="wishlistCatArt">Art</option>
+  <option value="Outdoors" data-i18n="wishlistCatOutdoors">Outdoors</option>
+  <option value="Other" data-i18n="wishlistCatOther">Other</option>
+</select>
+
+        <div class="form-group">
+          <label for="wishLocation">Preferred location</label>
+          <input
+            type="text"
+            id="wishLocation"
+            maxlength="150"
+            placeholder="e.g. Algiers, Bab El Oued..."
+          >
+        </div>
+
+        <div class="wishlist-form-actions">
+          <button type="submit" id="wishSubmitButton">
+            Publish wish
+          </button>
+
+          <button
+            type="button"
+            id="wishCancelEdit"
+            hidden
+          >
+            Cancel
+          </button>
+        </div>
+
+        <p id="wishFormMessage" role="status" aria-live="polite"></p>
+
+      </form>
+    </div>
+
+    <!-- Published wishes -->
+    <div class="wishlist-results">
+      <h3>Community wishes</h3>
+
+      <div id="wishlistList">
+    <p data-i18n="wishlistLoading">Loading wishes...</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
 
       <!-- EDIT PROFILE -->
       <section class="dashboard-section" id="editProfile">
