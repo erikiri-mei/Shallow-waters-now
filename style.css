@@ -2102,3 +2102,50 @@ html[dir="rtl"] .wish-actions,
 html[dir="rtl"] .wishlist-form-actions {
   justify-content: flex-start;
 }
+
+/* PROFILE PHOTO GALLERY */
+
+.profile-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+  gap: 15px;
+  margin-top: 22px;
+}
+
+.gallery-photo-card {
+  overflow: hidden;
+  background: #fffaf5;
+  border: 1px solid #d8c4ae;
+  border-radius: 12px;
+  padding: 8px;
+}
+
+.gallery-photo-card img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+.gallery-delete-button {
+  display: block;
+  width: 100%;
+  margin-top: 8px;
+  padding: 8px;
+  border: 1px solid #d8c4ae;
+  border-radius: 20px;
+  background: #f4eadf;
+  color: var(--red);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.gallery-delete-button:hover {
+  background: #ead8c5;
+}
+
+.gallery-delete-button:disabled {
+  opacity: 0.5;
+  cursor: wait;
+}
