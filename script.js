@@ -3095,6 +3095,158 @@ async function dashboardLoadNotifications() {
   dashboardRenderNotifications();
 }
 
+
+// =================================
+// PROFILE PHOTO GALLERY
+// =================================
+
+async function dashboardLoadGallery() {
+  const gallery = $("#profileGallery");
+
+  if (!gallery || !currentUser) return;
+
+  gallery.innerHTML = "<p>Loading your photos...</p>";
+
+  try {
+    const { data: files, error } = await wkSupabase.storage
+      .from("profile-gallery")
+      .list(currentUser.id, {
+        limit: 100,
+        sortBy: { column: "created_at", order: "desc" }
+      });
+
+    if (error) throw error;
+
+    const photos = (files || []).filter(file =>
+      file.name && file.name !== ".emptyFolderPlaceholder"
+    );
+
+    if (!photos.length) {
+      gallery.innerHTML = "<p>Your gallery is empty for now.</p>";
+      return;
+    }
+
+    gallery.innerHTML = "";
+
+    for (const file of photos) {
+      const filePath = `${currentUser.id}/${file.name}`;
+
+      const { data, error: urlError } = await wkSupabase.storage
+        .from("profile-gallery")
+        .createSignedUrl(filePath, 3600);
+
+      if (urlError) {
+        console.error("Could not load gallery photo:", urlError);
+        continue;
+      }
+
+      const card = document.createElement("div");
+      card.className = "gallery-photo-card";
+
+      const image = document.createElement("img");
+      image.src = data.signedUrl;
+      image.alt = "Photo in your gallery";
+      image.loading = "lazy";
+
+      const deleteButton = document.createElement("button");
+      deleteButton.type = "button";
+      deleteButton.className = "gallery-delete-button";
+      deleteButton.textContent = "Delete";
+
+      deleteButton.addEventListener("click", async () => {
+        if (!confirm("Delete this photo from your gallery?")) return;
+
+        deleteButton.disabled = true;
+
+        const { error: deleteError } = await wkSupabase.storage
+          .from("profile-gallery")
+          .remove([filePath]);
+
+        if (deleteError) {
+          console.error("Gallery deletion failed:", deleteError);
+          dashboardMessage("Couldn't delete this photo.", true);
+          deleteButton.disabled = false;
+          return;
+        }
+
+        dashboardMessage("Photo deleted.");
+        await dashboardLoadGallery();
+      });
+
+      card.append(image, deleteButton);
+      gallery.appendChild(card);
+    }
+
+    if (!gallery.children.length) {
+      gallery.innerHTML = "<p>Your photos couldn't be loaded.</p>";
+    }
+
+  } catch (error) {
+    console.error("Gallery loading error:", error);
+    gallery.innerHTML = "<p>Couldn't load your gallery. Please try again.</p>";
+  }
+}
+
+
+// Upload gallery photos
+$("#galleryUpload")?.addEventListener("change", async event => {
+  const input = event.target;
+  const files = Array.from(input.files || []);
+
+  if (!files.length) return;
+
+  if (!currentUser) {
+    dashboardMessage("Please sign in first.", true);
+    input.value = "";
+    return;
+  }
+
+  const allowedTypes = ["image/jpeg", "image/png", "image/webp"];
+
+  for (const file of files) {
+    if (!allowedTypes.includes(file.type)) {
+      dashboardMessage("Please select JPG, PNG or WebP images only.", true);
+      input.value = "";
+      return;
+    }
+
+    if (file.size > 5 * 1024 * 1024) {
+      dashboardMessage("Each image must be smaller than 5 MB.", true);
+      input.value = "";
+      return;
+    }
+  }
+
+  try {
+    dashboardMessage("Uploading your photos...");
+
+    for (const file of files) {
+      const extension = file.name.split(".").pop().toLowerCase();
+      const filePath =
+        `${currentUser.id}/${Date.now()}-${Math.random().toString(36).slice(2)}.${extension}`;
+
+      const { error } = await wkSupabase.storage
+        .from("profile-gallery")
+        .upload(filePath, file, {
+          contentType: file.type,
+          upsert: false
+        });
+
+      if (error) throw error;
+    }
+
+    dashboardMessage("Your photos have been uploaded!");
+    await dashboardLoadGallery();
+
+  } catch (error) {
+    console.error("Gallery upload error:", error);
+    dashboardMessage(error.message || "Couldn't upload your photos.", true);
+
+  } finally {
+    input.value = "";
+  }
+});
+
 async function loadDashboard() {
   if (!currentUser) {
     openAccountModal("login");
@@ -3108,11 +3260,12 @@ async function loadDashboard() {
   dashboardUpdateStats();
 
     await Promise.all([
-    dashboardLoadProfile(),
-    dashboardLoadActivities(),
-    dashboardLoadNotifications(),
-    dashboardLoadInterests()
-  ]);
+  dashboardLoadProfile(),
+  dashboardLoadActivities(),
+  dashboardLoadNotifications(),
+  dashboardLoadInterests(),
+  dashboardLoadGallery()
+]);
 }
 
 function showHomepage() {
@@ -3333,11 +3486,6 @@ $("#avatarUpload")?.addEventListener("change", async (event) => {
   } finally {
     event.target.value = "";
   }
-});
-
-$("#galleryUpload")?.addEventListener("change", () => {
-  $("#galleryUpload").value = "";
-  alert("Gallery uploads aren't set up yet. Image storage needs a separate setup.");
 });
 
 // The current database does not contain these profile settings yet.
